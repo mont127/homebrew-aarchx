@@ -1,6 +1,6 @@
 cask "aarchx" do
-  version "1.0.2"
-  sha256 "765c147e7c06a356bb9bf14b9bc04441e9f1016b8f4966a0513cdd214364e371"
+  version "1.0.3"
+  sha256 "3fa3714f8991ba2392d0bf7b44d97540f98e0f019c8a21644e67847c5f91d1a3"
 
   url "https://github.com/mont127/AArchX/releases/download/v#{version}/aarchx-macos-arm64.tar.gz"
   name "AArchX"
